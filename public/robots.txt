@@ -1,0 +1,6 @@
+# https://www.robotstxt.org/robotstxt.html
+User-agent: *
+Allow: /
+
+# Sitemap must be an absolute URL (replace with your production URL when you deploy)
+Sitemap: http://127.0.0.1:4200/sitemap.xml
